@@ -1,0 +1,7 @@
+<Project>
+
+    <PropertyGroup>
+        <ArtifactsPath>$(MSBuildThisFileDirectory)../../build/dotnet</ArtifactsPath>
+    </PropertyGroup>
+
+</Project>
